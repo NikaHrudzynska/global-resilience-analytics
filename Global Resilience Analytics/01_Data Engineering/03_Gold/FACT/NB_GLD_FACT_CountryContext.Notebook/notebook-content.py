@@ -36,7 +36,7 @@ ENTITY_DIM = "dbo.dim_entity"
 DATE_DIM = "dbo.dim_date"
 INDICATOR_DIM = "dbo.dim_indicator"
 
-TARGET_TABLE = "dbo.fact_country_context"
+TARGET_TABLE = "dbo.fact_socioeconomic_context"
 
 
 CONTEXT_INDICATORS = {
@@ -726,7 +726,7 @@ print(
 # ------------------------------------------------------------
 
 
-TARGET_TABLE = "dbo.fact_country_context"
+TARGET_TABLE = "dbo.fact_socioeconomic_context"
 
 MERGE_KEYS = ["entity_key", "year_key", "indicator_key"]
 
@@ -768,7 +768,7 @@ if missing_rows:
 
 saved_rows = spark.table(TARGET_TABLE).count()
 
-print("FACT COUNTRY CONTEXT MERGED")
+print("FACT COUNTRY SocioEconomic CONTEXT MERGED")
 print(f"Target             : {TARGET_TABLE}")
 print(f"Rows               : {saved_rows:,}")
 print(f"Entities           : {validation['entities']:,}")

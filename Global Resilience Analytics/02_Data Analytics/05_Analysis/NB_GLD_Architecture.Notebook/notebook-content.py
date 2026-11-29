@@ -27,6 +27,8 @@
 Чи вплив короткостроковий, накопичуваний або стійкий?
 Чи відрізняються patterns між регіонами, income groups і conflict contexts?
 
+Project version: 0.1
+
 # METADATA ********************
 
 # META {

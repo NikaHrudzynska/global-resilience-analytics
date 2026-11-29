@@ -356,6 +356,59 @@ print(
 # CELL ********************
 
 # ------------------------------------------------------------
+# ADD UNICEF REGIONAL ENTITIES
+# ------------------------------------------------------------
+
+unicef_regions_df = (
+    spark.table("dbo_1.silver_unicef_child_social_protection")
+    .filter(
+        F.col("iso3").startswith("AU_")
+        | F.col("iso3").startswith("AUREC_")
+    )
+    .select(
+        F.upper(F.trim("iso3")).alias("entity_code")
+    )
+    .distinct()
+    .withColumn("entity_name", F.col("entity_code"))
+    .withColumn("entity_type_raw", F.lit("AGGREGATE"))
+)
+
+for name, dtype in [
+    ("iso2", "string"),
+    ("region_code", "string"),
+    ("region", "string"),
+    ("income_level_code", "string"),
+    ("income_level", "string"),
+    ("lending_type_code", "string"),
+    ("lending_type", "string"),
+    ("capital_city", "string"),
+    ("longitude", "double"),
+    ("latitude", "double")
+]:
+    unicef_regions_df = unicef_regions_df.withColumn(
+        name, F.lit(None).cast(dtype)
+    )
+
+unicef_regions_df = unicef_regions_df.join(
+    entity_source_df.select("entity_code"),
+    "entity_code",
+    "left_anti"
+)
+
+entity_source_df = entity_source_df.unionByName(unicef_regions_df)
+
+print(f"UNICEF regional entities added: {unicef_regions_df.count()}")
+
+# METADATA ********************
+
+# META {
+# META   "language": "python",
+# META   "language_group": "synapse_pyspark"
+# META }
+
+# CELL ********************
+
+# ------------------------------------------------------------
 # ADD COUNTRY ENTITIES MISSING FROM WORLD BANK
 # ------------------------------------------------------------
 
@@ -536,6 +589,60 @@ print(
 # CELL ********************
 
 # ------------------------------------------------------------
+# ADD IDMC ENTITIES
+# ------------------------------------------------------------
+
+idmc_df = (
+    spark.table("dbo_1.silver_idmc_displacement")
+    .filter(F.col("iso3").isin("AB9", "TWN"))
+    .select(
+        F.upper(F.trim("iso3")).alias("entity_code"),
+        F.col("country_name").alias("entity_name")
+    )
+    .distinct()
+)
+
+idmc_df = (
+    idmc_df
+    .withColumn("entity_type_raw", F.lit("COUNTRY_OR_TERRITORY"))
+)
+
+for col_name, dtype in [
+    ("iso2", "string"),
+    ("region_code", "string"),
+    ("region", "string"),
+    ("income_level_code", "string"),
+    ("income_level", "string"),
+    ("lending_type_code", "string"),
+    ("lending_type", "string"),
+    ("capital_city", "string"),
+    ("longitude", "double"),
+    ("latitude", "double")
+]:
+    idmc_df = idmc_df.withColumn(
+        col_name, F.lit(None).cast(dtype)
+    )
+
+idmc_df = idmc_df.join(
+    entity_source_df.select("entity_code"),
+    "entity_code",
+    "left_anti"
+)
+
+entity_source_df = entity_source_df.unionByName(idmc_df)
+
+print(f"IDMC entities added: {idmc_df.count()}")
+
+# METADATA ********************
+
+# META {
+# META   "language": "python",
+# META   "language_group": "synapse_pyspark"
+# META }
+
+# CELL ********************
+
+# ------------------------------------------------------------
 # CLASSIFY AND LINK ENTITIES
 # ------------------------------------------------------------
 
@@ -566,25 +673,22 @@ entity_linked_df = (
 
     .withColumn(
         "is_country_level",
-
         (
             F.col("country_iso3").isNotNull()
             |
-            (
-                F.col("entity_type_raw")
-                == "HISTORICAL_COUNTRY"
-            )
+            (F.col("entity_type_raw") == "HISTORICAL_COUNTRY")
+            |
+            (F.col("entity_code") == "TWN")
         )
         &
-        ~F.col("entity_code").isin(
-              excluded_codes
-        )
+        ~F.col("entity_code").isin(excluded_codes)
     )
 
     .withColumn(
         "is_aggregate",
-
-        ~F.col("is_country_level")
+        (F.col("entity_type_raw") == "AGGREGATE")
+        |
+        F.col("entity_code").isin(excluded_codes)
     )
 
     .withColumn(
@@ -670,6 +774,11 @@ entity_linked_df = (
             )
         )
         
+        .when(
+            F.col("entity_type_raw") == "COUNTRY_OR_TERRITORY",
+            F.lit("COUNTRY_OR_TERRITORY")
+        )
+
         .otherwise(
             F.lit("OTHER_ENTITY")
         )
