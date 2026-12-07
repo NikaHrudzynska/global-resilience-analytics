@@ -576,3 +576,71 @@ print("Gold modified: NO")
 # META   "language": "python",
 # META   "language_group": "synapse_pyspark"
 # META }
+
+# CELL ********************
+
+# ============================================================
+# EXPORT — DISPLACEMENT & FERTILITY
+# ============================================================
+
+# PURPOSE
+# Preserve correlations, fixed-effects regressions and
+# population-normalized sensitivity results for Power BI.
+
+# METHOD
+# Export existing pandas DataFrames into one validated JSON.
+
+# No statistical recalculation or Gold modifications.
+
+from pathlib import Path
+import json
+import pandas as pd
+
+EXPORT_DIR = Path("/lakehouse/default/Files/analysis_exports")
+EXPORT_DIR.mkdir(parents=True, exist_ok=True)
+
+OUTPUTS = {
+    "correlations": correlations,
+    "regressions": regression_results,
+    "sensitivity": sensitivity_df
+}
+
+for name, frame in OUTPUTS.items():
+    assert isinstance(frame, pd.DataFrame) and not frame.empty, (
+        f"Missing or empty result: {name}"
+    )
+
+payload = {
+    "research_domain": "DISPLACEMENT",
+    "results": {
+        name: json.loads(frame.to_json(orient="records"))
+        for name, frame in OUTPUTS.items()
+    }
+}
+
+target = EXPORT_DIR / "displacement.json"
+
+target.write_text(
+    json.dumps(payload, ensure_ascii=False),
+    encoding="utf-8"
+)
+
+saved = json.loads(target.read_text(encoding="utf-8"))
+
+for name, frame in OUTPUTS.items():
+    assert len(saved["results"][name]) == len(frame)
+
+print("DISPLACEMENT RESULTS EXPORTED")
+print(f"File         : {target.name}")
+print(f"Correlations : {len(correlations)}")
+print(f"Regressions  : {len(regression_results)}")
+print(f"Sensitivity  : {len(sensitivity_df)}")
+print(f"Total        : {sum(len(x) for x in OUTPUTS.values())}")
+
+
+# METADATA ********************
+
+# META {
+# META   "language": "python",
+# META   "language_group": "synapse_pyspark"
+# META }

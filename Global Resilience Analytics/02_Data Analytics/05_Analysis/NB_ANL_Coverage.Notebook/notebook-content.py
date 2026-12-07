@@ -292,3 +292,74 @@ print("Gold modified : NO")
 # META   "language": "python",
 # META   "language_group": "synapse_pyspark"
 # META }
+
+# CELL ********************
+
+# ============================================================
+# EXPORT ANALYTICAL COVERAGE
+# ============================================================
+
+# PURPOSE
+# Preserve domain, temporal and research feasibility
+# results for Semantic Model and Power BI.
+
+# METHOD
+# Export existing coverage DataFrames into one JSON file.
+
+# RULES
+# - No statistical recalculation.
+# - No Gold modifications.
+# - Preserve original coverage values.
+
+from pathlib import Path
+import json
+import pandas as pd
+
+EXPORT_DIR = Path("/lakehouse/default/Files/analysis_exports")
+EXPORT_DIR.mkdir(parents=True, exist_ok=True)
+
+OUTPUTS = {
+    "domain_coverage": coverage_df.toPandas(),
+    "temporal_coverage": temporal_df.toPandas(),
+    "research_readiness": readiness.toPandas()
+}
+
+for name, frame in OUTPUTS.items():
+    assert isinstance(frame, pd.DataFrame) and not frame.empty, (
+        f"Missing or empty result: {name}"
+    )
+
+payload = {
+    "research_domain": "DATA_COVERAGE",
+    "results": {
+        name: json.loads(frame.to_json(orient="records"))
+        for name, frame in OUTPUTS.items()
+    }
+}
+
+target = EXPORT_DIR / "data_coverage.json"
+
+target.write_text(
+    json.dumps(payload, ensure_ascii=False),
+    encoding="utf-8"
+)
+
+saved = json.loads(target.read_text(encoding="utf-8"))
+
+for name, frame in OUTPUTS.items():
+    assert len(saved["results"][name]) == len(frame)
+
+print("DATA COVERAGE EXPORTED")
+print(f"File             : {target.name}")
+print(f"Domain coverage  : {len(OUTPUTS['domain_coverage'])}")
+print(f"Temporal coverage: {len(OUTPUTS['temporal_coverage'])}")
+print(f"Research readiness: {len(OUTPUTS['research_readiness'])}")
+print(f"Total            : {sum(len(x) for x in OUTPUTS.values())}")
+
+
+# METADATA ********************
+
+# META {
+# META   "language": "python",
+# META   "language_group": "synapse_pyspark"
+# META }

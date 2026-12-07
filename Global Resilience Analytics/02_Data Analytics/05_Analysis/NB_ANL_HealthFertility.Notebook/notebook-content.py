@@ -692,3 +692,76 @@ print("Gold modified: NO")
 # META   "language": "python",
 # META   "language_group": "synapse_pyspark"
 # META }
+
+# CELL ********************
+
+# ============================================================
+# EXPORT HEALTH & FERTILITY RESULTS
+# ============================================================
+
+# PURPOSE
+# Preserve health research results and demographic coverage
+# for future Semantic Model and Power BI.
+
+# METHOD
+# Export completed pandas DataFrames into one JSON file.
+
+# RULES
+# - No statistical recalculation.
+# - Preserve indicator and population-group metadata.
+# - Do not modify Gold tables.
+
+from pathlib import Path
+import json
+import pandas as pd
+
+EXPORT_DIR = Path("/lakehouse/default/Files/analysis_exports")
+EXPORT_DIR.mkdir(parents=True, exist_ok=True)
+
+OUTPUTS = {
+    "indicator_coverage": selected,
+    "correlations": correlations,
+    "regressions": regression_results,
+    "female_coverage": female_summary.toPandas()
+}
+
+for name, frame in OUTPUTS.items():
+    assert isinstance(frame, pd.DataFrame) and not frame.empty, (
+        f"Missing or empty result: {name}"
+    )
+
+payload = {
+    "research_domain": "HEALTH",
+    "results": {
+        name: json.loads(frame.to_json(orient="records"))
+        for name, frame in OUTPUTS.items()
+    }
+}
+
+target = EXPORT_DIR / "health.json"
+
+target.write_text(
+    json.dumps(payload, ensure_ascii=False),
+    encoding="utf-8"
+)
+
+saved = json.loads(target.read_text(encoding="utf-8"))
+
+for name, frame in OUTPUTS.items():
+    assert len(saved["results"][name]) == len(frame)
+
+print("HEALTH RESULTS EXPORTED")
+print(f"File             : {target.name}")
+print(f"Indicator coverage: {len(selected)}")
+print(f"Correlations     : {len(correlations)}")
+print(f"Regressions      : {len(regression_results)}")
+print(f"Female coverage  : {len(female_summary.toPandas())}")
+print(f"Total            : {sum(len(x) for x in OUTPUTS.values())}")
+
+
+# METADATA ********************
+
+# META {
+# META   "language": "python",
+# META   "language_group": "synapse_pyspark"
+# META }

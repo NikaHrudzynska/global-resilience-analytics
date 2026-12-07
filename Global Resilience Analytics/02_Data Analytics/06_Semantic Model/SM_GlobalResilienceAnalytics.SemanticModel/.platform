@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "SM_GlobalResilienceAnalytics"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "84452c0d-7dad-9609-4155-4d7aa7935878"
+  }
+}

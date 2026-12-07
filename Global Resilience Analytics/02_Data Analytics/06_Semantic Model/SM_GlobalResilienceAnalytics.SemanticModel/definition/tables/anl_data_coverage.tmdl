@@ -1,0 +1,286 @@
+table anl_data_coverage
+	lineageTag: ae812c73-dc1e-40db-b2a3-b73b14a93dba
+	sourceLineageTag: [dbo].[anl_data_coverage]
+
+	column research_domain
+		dataType: string
+		lineageTag: a2754f06-dabc-4fc0-9dfd-193345f8e60b
+		sourceLineageTag: research_domain
+		summarizeBy: none
+		sourceColumn: research_domain
+
+		annotation SummarizationSetBy = Automatic
+
+	column result_type
+		dataType: string
+		lineageTag: 4508e132-6a5a-41d0-bf96-794c52b755e1
+		sourceLineageTag: result_type
+		summarizeBy: none
+		sourceColumn: result_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_notebook_export
+		dataType: string
+		lineageTag: bb060598-5f57-4c47-90e9-e5d2ad50a375
+		sourceLineageTag: source_notebook_export
+		summarizeBy: none
+		sourceColumn: source_notebook_export
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_system
+		dataType: string
+		lineageTag: 3fb553f7-6db1-43bc-969b-9912787be064
+		sourceLineageTag: source_system
+		summarizeBy: none
+		sourceColumn: source_system
+
+		annotation SummarizationSetBy = Automatic
+
+	column domain
+		dataType: string
+		lineageTag: 7d2a2a6b-cda8-4e83-a2ec-0e823de5c1a6
+		sourceLineageTag: domain
+		summarizeBy: none
+		sourceColumn: domain
+
+		annotation SummarizationSetBy = Automatic
+
+	column predictor
+		dataType: string
+		lineageTag: 9b61f0a8-da03-4d8c-ad86-2642f013086e
+		sourceLineageTag: predictor
+		summarizeBy: none
+		sourceColumn: predictor
+
+		annotation SummarizationSetBy = Automatic
+
+	column outcome
+		dataType: string
+		lineageTag: d907222e-6e56-4713-9cf3-a5ba59838328
+		sourceLineageTag: outcome
+		summarizeBy: none
+		sourceColumn: outcome
+
+		annotation SummarizationSetBy = Automatic
+
+	column indicator_code
+		dataType: string
+		lineageTag: f98fd610-c6f4-4ed4-b447-27bfda271b44
+		sourceLineageTag: indicator_code
+		summarizeBy: none
+		sourceColumn: indicator_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column indicator_name
+		dataType: string
+		lineageTag: 71dd8449-549e-42cb-940a-957ecfe799ef
+		sourceLineageTag: indicator_name
+		summarizeBy: none
+		sourceColumn: indicator_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column unit
+		dataType: string
+		lineageTag: 4a1b596e-3760-4637-b8a6-f45871ea84f1
+		sourceLineageTag: unit
+		summarizeBy: none
+		sourceColumn: unit
+
+		annotation SummarizationSetBy = Automatic
+
+	column population_group_key
+		dataType: string
+		lineageTag: 90985e5e-e08e-4b83-8c57-f4d2980a7477
+		sourceLineageTag: population_group_key
+		summarizeBy: none
+		sourceColumn: population_group_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column series_detail
+		dataType: string
+		lineageTag: 396c7ec6-15c1-42e1-bd55-c55ca31cfe03
+		sourceLineageTag: series_detail
+		summarizeBy: none
+		sourceColumn: series_detail
+
+		annotation SummarizationSetBy = Automatic
+
+	column temporal_alignment
+		dataType: string
+		lineageTag: af12eba4-bcdb-4d0e-b680-01aab9b1ab1a
+		sourceLineageTag: temporal_alignment
+		summarizeBy: none
+		sourceColumn: temporal_alignment
+
+		annotation SummarizationSetBy = Automatic
+
+	column first_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 0ef97978-c475-4373-a8cf-abc31fa4835a
+		sourceLineageTag: first_year
+		summarizeBy: sum
+		sourceColumn: first_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column last_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 9532d98b-5fd4-4bf2-8aa7-c0303bba96cd
+		sourceLineageTag: last_year
+		summarizeBy: sum
+		sourceColumn: last_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column year
+		dataType: int64
+		formatString: 0
+		lineageTag: ca59ae65-0e7a-4b82-a024-0c90700b2b0e
+		sourceLineageTag: year
+		summarizeBy: sum
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+	column years
+		dataType: int64
+		formatString: 0
+		lineageTag: 6c46bcaa-dcc6-43f7-9131-a5a6ef216062
+		sourceLineageTag: years
+		summarizeBy: sum
+		sourceColumn: years
+
+		annotation SummarizationSetBy = Automatic
+
+	column lag_years
+		dataType: int64
+		formatString: 0
+		lineageTag: 0161fb74-0014-4f4a-8c59-122b34ec7977
+		sourceLineageTag: lag_years
+		summarizeBy: sum
+		sourceColumn: lag_years
+
+		annotation SummarizationSetBy = Automatic
+
+	column observations
+		dataType: int64
+		formatString: 0
+		lineageTag: 482bd3bb-5958-43b1-96eb-54b8d062c9ba
+		sourceLineageTag: observations
+		summarizeBy: sum
+		sourceColumn: observations
+
+		annotation SummarizationSetBy = Automatic
+
+	column country_years
+		dataType: int64
+		formatString: 0
+		lineageTag: c7502e3b-9f04-4181-9b60-9f7b5c266fa6
+		sourceLineageTag: country_years
+		summarizeBy: sum
+		sourceColumn: country_years
+
+		annotation SummarizationSetBy = Automatic
+
+	column matched_country_years
+		dataType: int64
+		formatString: 0
+		lineageTag: e09fb427-25a0-4b11-9f7c-419232eb430f
+		sourceLineageTag: matched_country_years
+		summarizeBy: sum
+		sourceColumn: matched_country_years
+
+		annotation SummarizationSetBy = Automatic
+
+	column countries
+		dataType: int64
+		formatString: 0
+		lineageTag: 5622a3da-00b4-4b4b-a1f8-2e770daea8ab
+		sourceLineageTag: countries
+		summarizeBy: sum
+		sourceColumn: countries
+
+		annotation SummarizationSetBy = Automatic
+
+	column population_groups
+		dataType: int64
+		formatString: 0
+		lineageTag: ebde3696-5ee7-4ddf-85ad-bb5c249aa44e
+		sourceLineageTag: population_groups
+		summarizeBy: sum
+		sourceColumn: population_groups
+
+		annotation SummarizationSetBy = Automatic
+
+	column female_observations
+		dataType: int64
+		formatString: 0
+		lineageTag: f828548e-7c0a-440b-aa7f-a5577ba89dab
+		sourceLineageTag: female_observations
+		summarizeBy: sum
+		sourceColumn: female_observations
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_observations
+		dataType: int64
+		formatString: 0
+		lineageTag: 5f329941-4cfb-4f4a-9ae1-364b37aa7a19
+		sourceLineageTag: total_observations
+		summarizeBy: sum
+		sourceColumn: total_observations
+
+		annotation SummarizationSetBy = Automatic
+
+	column max_country_years
+		dataType: int64
+		formatString: 0
+		lineageTag: 0682419f-237a-405a-ab73-8cc5cb52f1ca
+		sourceLineageTag: max_country_years
+		summarizeBy: sum
+		sourceColumn: max_country_years
+
+		annotation SummarizationSetBy = Automatic
+
+	column max_countries
+		dataType: int64
+		formatString: 0
+		lineageTag: 9c8ee0a8-efc6-4b10-9ad3-9ec6099f29ad
+		sourceLineageTag: max_countries
+		summarizeBy: sum
+		sourceColumn: max_countries
+
+		annotation SummarizationSetBy = Automatic
+
+	column status
+		dataType: string
+		lineageTag: 5ba2d2be-03ef-4cb6-920c-803deb40d15c
+		sourceLineageTag: status
+		summarizeBy: none
+		sourceColumn: status
+
+		annotation SummarizationSetBy = Automatic
+
+	column metadata_json
+		dataType: string
+		lineageTag: 5cb12650-eefc-411c-a6ff-8821302d527b
+		sourceLineageTag: metadata_json
+		summarizeBy: none
+		sourceColumn: metadata_json
+
+		annotation SummarizationSetBy = Automatic
+
+	partition anl_data_coverage = entity
+		mode: directLake
+		source
+			entityName: anl_data_coverage
+			schemaName: dbo
+			expressionSource: 'DirectLake - LH_Gold'
+

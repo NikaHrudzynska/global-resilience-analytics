@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DataPipeline",
+    "displayName": "PL_GlobalResilience_Load_All"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "3d8b49f5-a153-9db0-432a-f71ecb0ce9b2"
+  }
+}

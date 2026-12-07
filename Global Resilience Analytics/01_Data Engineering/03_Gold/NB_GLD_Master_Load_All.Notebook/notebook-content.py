@@ -308,6 +308,9 @@ for name, keys in GRAINS.items():
         )
     ).count()
 
+    # Initialize for every table, including dimensions.
+    unmatched = 0
+
     if name.startswith("fact_"):
         for key, dim in DIM_KEYS.items():
             if key in df.columns:

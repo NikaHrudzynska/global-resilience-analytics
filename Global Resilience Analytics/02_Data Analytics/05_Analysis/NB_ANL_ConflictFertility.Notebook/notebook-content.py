@@ -600,3 +600,79 @@ print("Gold modified: NO")
 # META   "language": "python",
 # META   "language_group": "synapse_pyspark"
 # META }
+
+# CELL ********************
+
+# ============================================================
+# EXPORT CONFLICT & FERTILITY RESULTS
+# ============================================================
+
+# PURPOSE
+# Preserve all completed conflict-fertility research results
+# for future Semantic Model and Power BI visualization.
+
+# METHOD
+# Export four existing pandas DataFrames into one JSON file.
+
+# SAFEGUARDS
+# - No statistical recalculation.
+# - No Gold modifications.
+# - Preserve original values and model metadata.
+# - Validate all four exported result groups.
+
+from pathlib import Path
+import json
+import pandas as pd
+
+EXPORT_DIR = Path("/lakehouse/default/Files/analysis_exports")
+EXPORT_DIR.mkdir(parents=True, exist_ok=True)
+
+OUTPUTS = {
+    "correlations": correlations,
+    "regressions": regression_results,
+    "dynamics": results,
+    "trend_comparison": summary
+}
+
+# Validate before exporting.
+for name, frame in OUTPUTS.items():
+    assert isinstance(frame, pd.DataFrame) and not frame.empty, (
+        f"Missing or empty DataFrame: {name}"
+    )
+
+payload = {
+    "research_domain": "CONFLICT",
+    "results": {
+        name: json.loads(frame.to_json(orient="records"))
+        for name, frame in OUTPUTS.items()
+    }
+}
+
+target = EXPORT_DIR / "conflict.json"
+
+target.write_text(
+    json.dumps(payload, ensure_ascii=False),
+    encoding="utf-8"
+)
+
+# Verify saved results.
+saved = json.loads(target.read_text(encoding="utf-8"))
+
+for name, frame in OUTPUTS.items():
+    assert len(saved["results"][name]) == len(frame)
+
+print("CONFLICT RESULTS EXPORTED")
+print(f"File             : {target.name}")
+print(f"Correlations     : {len(correlations)}")
+print(f"Regressions      : {len(regression_results)}")
+print(f"Dynamics         : {len(results)}")
+print(f"Trend comparison : {len(summary)}")
+print(f"Total            : {sum(len(x) for x in OUTPUTS.values())}")
+
+
+# METADATA ********************
+
+# META {
+# META   "language": "python",
+# META   "language_group": "synapse_pyspark"
+# META }

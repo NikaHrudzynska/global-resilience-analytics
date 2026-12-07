@@ -65,6 +65,36 @@ silver_df = (
     )
 )
 
+WORLD_BANK_UNITS = {
+    "SP.DYN.TFRT.IN": "births per woman",
+    "FP.CPI.TOTL.ZG": "annual %",
+    "MS.MIL.XPND.CD": "current US$",
+    "NY.GDP.PCAP.CD": "current US$",
+    "SH.XPD.CHEX.GD.ZS": "% of GDP",
+    "SL.UEM.TOTL.ZS": "% of total labor force",
+    "SP.POP.TOTL": "persons",
+    "SP.URB.TOTL.IN.ZS": "% of total population"
+}
+
+unit_map = F.create_map(
+    [
+        x
+        for code, unit in WORLD_BANK_UNITS.items()
+        for x in (F.lit(code), F.lit(unit))
+    ]
+)
+
+silver_df = silver_df.withColumn(
+    "unit",
+    F.coalesce(
+        F.when(
+            F.trim(F.col("unit")) != "",
+            F.trim(F.col("unit"))
+        ),
+        unit_map[F.col("indicator_code")]
+    )
+)
+
 # METADATA ********************
 
 # META {
