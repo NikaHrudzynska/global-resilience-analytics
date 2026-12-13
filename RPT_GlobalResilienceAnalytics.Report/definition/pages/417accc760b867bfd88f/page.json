@@ -1,0 +1,20 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.2.0/schema.json",
+  "name": "417accc760b867bfd88f",
+  "displayName": "Data Coverage",
+  "displayOption": "FitToPage",
+  "height": 1080,
+  "width": 1920,
+  "visualInteractions": [
+    {
+      "source": "c40ddd4e8f80346e3f11",
+      "target": "5ede17abc06f64921f2e",
+      "type": "NoFilter"
+    },
+    {
+      "source": "c40ddd4e8f80346e3f11",
+      "target": "fbd0f14cd75baa3e4d52",
+      "type": "DataFilter"
+    }
+  ]
+}

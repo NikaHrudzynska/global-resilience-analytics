@@ -1,0 +1,50 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.2.0/schema.json",
+  "name": "7903a93ef6c3062971ad",
+  "displayName": "Family Support & Fertility",
+  "displayOption": "FitToPage",
+  "height": 1080,
+  "width": 1920,
+  "visualInteractions": [
+    {
+      "source": "33d1675cac3354c2baba",
+      "target": "01cf01238de2a81106bf",
+      "type": "NoFilter"
+    },
+    {
+      "source": "33d1675cac3354c2baba",
+      "target": "8c9891ba2f1a6498e734",
+      "type": "NoFilter"
+    },
+    {
+      "source": "33d1675cac3354c2baba",
+      "target": "f8872bcd32e277f8c587",
+      "type": "NoFilter"
+    },
+    {
+      "source": "33d1675cac3354c2baba",
+      "target": "f071248eba2f88ad9e36",
+      "type": "NoFilter"
+    },
+    {
+      "source": "1ae68467788cf3494529",
+      "target": "1fa37e8c9445c9de7600",
+      "type": "NoFilter"
+    },
+    {
+      "source": "1ae68467788cf3494529",
+      "target": "01cf01238de2a81106bf",
+      "type": "NoFilter"
+    },
+    {
+      "source": "1ae68467788cf3494529",
+      "target": "8c9891ba2f1a6498e734",
+      "type": "NoFilter"
+    },
+    {
+      "source": "1ae68467788cf3494529",
+      "target": "f071248eba2f88ad9e36",
+      "type": "NoFilter"
+    }
+  ]
+}

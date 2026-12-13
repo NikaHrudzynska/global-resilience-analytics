@@ -1,0 +1,176 @@
+[
+  {
+    "uniqueIdentifier": "393f994d-63c0-45bc-94ef-78a30d16d109",
+    "payload": {
+      "name": "SM_GlobalResilienceAnalytics",
+      "type": "pbiMetrics"
+    },
+    "type": "container-v1"
+  },
+  {
+    "uniqueIdentifier": "04ad5ab2-b7c2-4316-9e43-f5a3d750278c",
+    "payload": {
+      "name": "PowerBI Metric",
+      "runSettings": {
+        "isStopped": false,
+        "executionIntervalInSeconds": 3600
+      },
+      "query": {
+        "queryString": "{\r\n  \"provider\": {},\r\n  \"metrics\": [\r\n    {\r\n      \"measure\": \"Country-Year Data Availability\"\r\n    }\r\n  ],\r\n  \"groupBy\": [\r\n    {\r\n      \"column\": \"Research Area\"\r\n    }\r\n  ]\r\n}",
+        "compositeKey": {
+          "name": "Research Area",
+          "keys": [
+            "Research Area"
+          ]
+        }
+      },
+      "metricDefinition": "{\"name\":\"Country-Year Data Availability\",\"definition\":{\"datasetId\":\"84452c0d-7dad-9609-4155-4d7aa7935878\",\"aggregation\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"anl_data_coverage\"}},\"Property\":\"country_years\"}},\"Function\":0},\"Name\":\"Country-Year Data Availability\"},\"dimensions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"anl_data_coverage\"}},\"Property\":\"domain\"},\"Name\":\"Research Area\"}],\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"a\",\"Entity\":\"anl_data_coverage\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"a\"}},\"Property\":\"result_type\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'domain_coverage'\"}}]]}}}]}},\"type\":\"DatasetMetric\"}",
+      "metadata": {
+        "datasetId": "84452c0d-7dad-9609-4155-4d7aa7935878",
+        "reportWorkspaceId": "1333b03d-6741-4bb3-a1e8-da2b90f99cab",
+        "reportId": "b7ca6e3a-f0ee-47d3-bf77-ce7ebf57cb4a",
+        "visualId": "5ede17abc06f64921f2e",
+        "pageId": "417accc760b867bfd88f",
+        "measureName": "Country-Year Data Availability",
+        "datasetWorkspaceId": "00000000-0000-0000-0000-000000000000"
+      },
+      "parentContainer": {
+        "targetUniqueIdentifier": "393f994d-63c0-45bc-94ef-78a30d16d109"
+      }
+    },
+    "type": "powerBiSource-v1"
+  },
+  {
+    "uniqueIdentifier": "516b6245-9eeb-4ddb-8291-68364521ee37",
+    "payload": {
+      "name": "SM_GlobalResilienceAnalytics",
+      "parentContainer": {
+        "targetUniqueIdentifier": "393f994d-63c0-45bc-94ef-78a30d16d109"
+      },
+      "definition": {
+        "type": "Event",
+        "instance": "{\"templateId\":\"SourceEvent\",\"templateVersion\":\"1.1\",\"steps\":[{\"name\":\"SourceEventStep\",\"id\":\"b7ae9180-67bc-4bdb-9378-499d30c111c3\",\"rows\":[{\"name\":\"SourceSelector\",\"kind\":\"SourceReference\",\"arguments\":[{\"name\":\"entityId\",\"type\":\"string\",\"value\":\"04ad5ab2-b7c2-4316-9e43-f5a3d750278c\"}]}]}]}"
+      }
+    },
+    "type": "timeSeriesView-v1"
+  },
+  {
+    "uniqueIdentifier": "ac209fcd-aba9-49b0-86bd-e7af57682b8a",
+    "payload": {
+      "name": "Research Area",
+      "parentObject": {
+        "targetUniqueIdentifier": "1aa97bb9-f156-42b3-8ac1-70e9251801ba"
+      },
+      "parentContainer": {
+        "targetUniqueIdentifier": "393f994d-63c0-45bc-94ef-78a30d16d109"
+      },
+      "definition": {
+        "type": "Attribute",
+        "instance": "{\"templateId\":\"BasicEventAttribute\",\"templateVersion\":\"1.1\",\"steps\":[{\"name\":\"EventSelectStep\",\"id\":\"5b3c3bf0-a815-4c7a-81e1-0f647d7e386f\",\"rows\":[{\"name\":\"EventSelector\",\"kind\":\"Event\",\"arguments\":[{\"kind\":\"EventReference\",\"type\":\"complex\",\"arguments\":[{\"name\":\"entityId\",\"type\":\"string\",\"value\":\"023d9079-49d1-4f8c-bd88-520c3c797476\"}],\"name\":\"event\"}]},{\"name\":\"EventFieldSelector\",\"kind\":\"EventField\",\"arguments\":[{\"name\":\"fieldName\",\"type\":\"string\",\"value\":\"Research Area\"}]}]},{\"name\":\"EventComputeStep\",\"id\":\"6d4d6edf-d836-40db-a328-ccfcaf211a0b\",\"rows\":[{\"name\":\"TypeAssertion\",\"kind\":\"TypeAssertion\",\"arguments\":[{\"name\":\"op\",\"type\":\"string\",\"value\":\"Text\"},{\"name\":\"format\",\"type\":\"string\",\"value\":\"\"}]}]}]}"
+      }
+    },
+    "type": "timeSeriesView-v1"
+  },
+  {
+    "uniqueIdentifier": "1aa97bb9-f156-42b3-8ac1-70e9251801ba",
+    "payload": {
+      "name": "Research Area",
+      "parentContainer": {
+        "targetUniqueIdentifier": "393f994d-63c0-45bc-94ef-78a30d16d109"
+      },
+      "definition": {
+        "type": "Object"
+      }
+    },
+    "type": "timeSeriesView-v1"
+  },
+  {
+    "uniqueIdentifier": "dcbcea2b-3f1a-4d5b-b447-2e40f5ff88bf",
+    "payload": {
+      "name": "Research Area",
+      "parentObject": {
+        "targetUniqueIdentifier": "1aa97bb9-f156-42b3-8ac1-70e9251801ba"
+      },
+      "parentContainer": {
+        "targetUniqueIdentifier": "393f994d-63c0-45bc-94ef-78a30d16d109"
+      },
+      "definition": {
+        "type": "Attribute",
+        "instance": "{\"templateId\":\"IdentityPartAttribute\",\"templateVersion\":\"1.1\",\"steps\":[{\"name\":\"IdPartStep\",\"id\":\"8b96fcd4-7f46-42d9-83d7-d18f372c9051\",\"rows\":[{\"name\":\"TypeAssertion\",\"kind\":\"TypeAssertion\",\"arguments\":[{\"name\":\"op\",\"type\":\"string\",\"value\":\"Text\"},{\"name\":\"format\",\"type\":\"string\",\"value\":\"\"}]}]}]}"
+      }
+    },
+    "type": "timeSeriesView-v1"
+  },
+  {
+    "uniqueIdentifier": "1de60710-15c4-44ec-9df0-4ba1c5ce3fc8",
+    "payload": {
+      "name": "Research Area tuple",
+      "parentObject": {
+        "targetUniqueIdentifier": "1aa97bb9-f156-42b3-8ac1-70e9251801ba"
+      },
+      "parentContainer": {
+        "targetUniqueIdentifier": "393f994d-63c0-45bc-94ef-78a30d16d109"
+      },
+      "definition": {
+        "type": "Attribute",
+        "instance": "{\"templateId\":\"IdentityTupleAttribute\",\"templateVersion\":\"1.1\",\"steps\":[{\"name\":\"IdStructureStep\",\"id\":\"44bffe47-7943-423c-9fca-9697e709abe8\",\"rows\":[{\"name\":\"IdPart\",\"kind\":\"IdPart\",\"arguments\":[{\"kind\":\"AttributeReference\",\"type\":\"complex\",\"arguments\":[{\"name\":\"entityId\",\"type\":\"string\",\"value\":\"dcbcea2b-3f1a-4d5b-b447-2e40f5ff88bf\"}],\"name\":\"idPart\"}]}]}]}"
+      }
+    },
+    "type": "timeSeriesView-v1"
+  },
+  {
+    "uniqueIdentifier": "023d9079-49d1-4f8c-bd88-520c3c797476",
+    "payload": {
+      "name": "PowerBI Metric",
+      "parentObject": {
+        "targetUniqueIdentifier": "1aa97bb9-f156-42b3-8ac1-70e9251801ba"
+      },
+      "parentContainer": {
+        "targetUniqueIdentifier": "393f994d-63c0-45bc-94ef-78a30d16d109"
+      },
+      "definition": {
+        "type": "Event",
+        "instance": "{\"templateId\":\"SplitEvent\",\"templateVersion\":\"1.1\",\"steps\":[{\"name\":\"SplitEventStep\",\"id\":\"bd7bd63b-c765-4948-aa0d-2090bdc30470\",\"rows\":[{\"name\":\"EventSelector\",\"kind\":\"Event\",\"arguments\":[{\"kind\":\"EventReference\",\"type\":\"complex\",\"arguments\":[{\"name\":\"entityId\",\"type\":\"string\",\"value\":\"516b6245-9eeb-4ddb-8291-68364521ee37\"}],\"name\":\"event\"}]},{\"name\":\"FieldIdMapping\",\"kind\":\"FieldIdMapping\",\"arguments\":[{\"name\":\"fieldName\",\"type\":\"string\",\"value\":\"Research Area\"},{\"kind\":\"AttributeReference\",\"type\":\"complex\",\"arguments\":[{\"name\":\"entityId\",\"type\":\"string\",\"value\":\"dcbcea2b-3f1a-4d5b-b447-2e40f5ff88bf\"}],\"name\":\"idPart\"}]},{\"name\":\"SplitEventOptions\",\"kind\":\"EventOptions\",\"arguments\":[{\"name\":\"isAuthoritative\",\"type\":\"boolean\",\"value\":true}]}]}]}"
+      }
+    },
+    "type": "timeSeriesView-v1"
+  },
+  {
+    "uniqueIdentifier": "a3941054-5749-4f31-9879-c49c1ac716bc",
+    "payload": {
+      "name": "Country-Year Data Availability",
+      "parentObject": {
+        "targetUniqueIdentifier": "1aa97bb9-f156-42b3-8ac1-70e9251801ba"
+      },
+      "parentContainer": {
+        "targetUniqueIdentifier": "393f994d-63c0-45bc-94ef-78a30d16d109"
+      },
+      "definition": {
+        "type": "Attribute",
+        "instance": "{\"templateId\":\"BasicEventAttribute\",\"templateVersion\":\"1.1\",\"steps\":[{\"name\":\"EventSelectStep\",\"id\":\"a20f1604-5e4e-449c-8549-d2cf066ec682\",\"rows\":[{\"name\":\"EventSelector\",\"kind\":\"Event\",\"arguments\":[{\"kind\":\"EventReference\",\"type\":\"complex\",\"arguments\":[{\"name\":\"entityId\",\"type\":\"string\",\"value\":\"023d9079-49d1-4f8c-bd88-520c3c797476\"}],\"name\":\"event\"}]},{\"name\":\"EventFieldSelector\",\"kind\":\"EventField\",\"arguments\":[{\"name\":\"fieldName\",\"type\":\"string\",\"value\":\"Country-Year Data Availability\"}]}]},{\"name\":\"EventComputeStep\",\"id\":\"2265335b-df4a-43b9-a593-2b71a003a0d4\",\"rows\":[{\"name\":\"TypeAssertion\",\"kind\":\"TypeAssertion\",\"arguments\":[{\"name\":\"op\",\"type\":\"string\",\"value\":\"Text\"},{\"name\":\"format\",\"type\":\"string\",\"value\":\"\"}]}]}]}"
+      }
+    },
+    "type": "timeSeriesView-v1"
+  },
+  {
+    "uniqueIdentifier": "2dfbd64b-df8d-48db-9e44-16ff3c72ea2e",
+    "payload": {
+      "name": "Country-Year Data Availability Alert",
+      "parentObject": {
+        "targetUniqueIdentifier": "1aa97bb9-f156-42b3-8ac1-70e9251801ba"
+      },
+      "parentContainer": {
+        "targetUniqueIdentifier": "393f994d-63c0-45bc-94ef-78a30d16d109"
+      },
+      "definition": {
+        "type": "Rule",
+        "instance": "{\"templateId\":\"AttributeTrigger\",\"templateVersion\":\"1.2.3\",\"steps\":[{\"name\":\"ScalarSelectStep\",\"id\":\"fecbb0ad-e579-4363-99e6-edb94657a475\",\"rows\":[{\"name\":\"AttributeSelector\",\"kind\":\"Attribute\",\"arguments\":[{\"kind\":\"AttributeReference\",\"type\":\"complex\",\"arguments\":[{\"name\":\"entityId\",\"type\":\"string\",\"value\":\"a3941054-5749-4f31-9879-c49c1ac716bc\"}],\"name\":\"attribute\"}]}]},{\"name\":\"ScalarDetectStep\",\"id\":\"f522a3a9-0589-49da-8763-56a14b537687\",\"rows\":[{\"name\":\"AnyValueChange\",\"kind\":\"AnyValueChange\",\"arguments\":[{\"name\":\"op\",\"type\":\"string\",\"value\":\"Changes\"}]},{\"name\":\"OccurrenceOption\",\"kind\":\"EachTime\",\"arguments\":[]}]},{\"name\":\"ActStep\",\"id\":\"9a37eb36-6c89-4c6d-b19e-873b471b3331\",\"rows\":[{\"name\":\"TeamsBinding\",\"kind\":\"TeamsMessage\",\"arguments\":[{\"name\":\"messageLocale\",\"type\":\"string\",\"value\":\"\"},{\"name\":\"recipients\",\"type\":\"array\",\"values\":[{\"type\":\"string\",\"value\":\"student@data-lab.space\"}]},{\"name\":\"headline\",\"type\":\"array\",\"values\":[{\"type\":\"string\",\"value\":\"Country-Year Data Availability Alert\"}]},{\"name\":\"optionalMessage\",\"type\":\"array\",\"values\":[{\"type\":\"string\",\"value\":\"The trigger condition has been met for your Power BI report\"}]},{\"name\":\"additionalInformation\",\"type\":\"array\",\"values\":[{\"kind\":\"NameReferencePair\",\"type\":\"complex\",\"arguments\":[{\"name\":\"name\",\"type\":\"string\",\"value\":\"Country-Year Data Availability\"},{\"kind\":\"AttributeReference\",\"type\":\"complexReference\",\"arguments\":[{\"name\":\"entityId\",\"type\":\"string\",\"value\":\"a3941054-5749-4f31-9879-c49c1ac716bc\"}],\"name\":\"reference\"}]},{\"kind\":\"NameReferencePair\",\"type\":\"complex\",\"arguments\":[{\"name\":\"name\",\"type\":\"string\",\"value\":\"Research Area\"},{\"kind\":\"AttributeReference\",\"type\":\"complexReference\",\"arguments\":[{\"name\":\"entityId\",\"type\":\"string\",\"value\":\"ac209fcd-aba9-49b0-86bd-e7af57682b8a\"}],\"name\":\"reference\"}]}]}]}]}]}",
+        "settings": {
+          "shouldRun": true,
+          "shouldApplyRuleOnUpdate": false
+        }
+      }
+    },
+    "type": "timeSeriesView-v1"
+  }
+]

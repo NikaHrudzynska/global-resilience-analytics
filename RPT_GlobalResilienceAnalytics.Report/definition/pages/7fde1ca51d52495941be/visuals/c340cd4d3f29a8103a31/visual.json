@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "c340cd4d3f29a8103a31",
+  "position": {
+    "x": 26.666666666666664,
+    "y": 581.11111111111109,
+    "z": 3,
+    "height": 25.555555555555554,
+    "width": 1868.8888888888889,
+    "tabOrder": 3
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Correlations describe statistical associations between displacement measures and fertility. They do not establish whether displacement caused changes in reproductive behavior.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "14px"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

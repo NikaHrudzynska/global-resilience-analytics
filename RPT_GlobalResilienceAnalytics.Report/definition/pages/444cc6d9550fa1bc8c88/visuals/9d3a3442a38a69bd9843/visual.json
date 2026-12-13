@@ -1,0 +1,637 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "9d3a3442a38a69bd9843",
+  "position": {
+    "x": 0,
+    "y": 384.44444444444446,
+    "z": 1,
+    "height": 695.55555555555554,
+    "width": 1920,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "anl_data_coverage"
+                    }
+                  },
+                  "Property": "indicator_name"
+                }
+              },
+              "queryRef": "anl_data_coverage.indicator_name",
+              "nativeQueryRef": "Indicator",
+              "displayName": "Indicator"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "anl_data_coverage"
+                    }
+                  },
+                  "Property": "indicator_code"
+                }
+              },
+              "queryRef": "anl_data_coverage.indicator_code",
+              "nativeQueryRef": "Indicator Code",
+              "displayName": "Indicator Code"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "anl_data_coverage"
+                    }
+                  },
+                  "Property": "source_system"
+                }
+              },
+              "queryRef": "anl_data_coverage.source_system",
+              "nativeQueryRef": "Data Source",
+              "displayName": "Data Source"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "anl_data_coverage"
+                    }
+                  },
+                  "Property": "series_detail"
+                }
+              },
+              "queryRef": "anl_data_coverage.series_detail",
+              "nativeQueryRef": "Series Details",
+              "displayName": "Series Details"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "anl_data_coverage"
+                    }
+                  },
+                  "Property": "population_group_key"
+                }
+              },
+              "queryRef": "anl_data_coverage.population_group_key",
+              "nativeQueryRef": "Population Group ID",
+              "displayName": "Population Group ID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "anl_data_coverage"
+                    }
+                  },
+                  "Property": "unit"
+                }
+              },
+              "queryRef": "anl_data_coverage.unit",
+              "nativeQueryRef": "Measurement Unit",
+              "displayName": "Measurement Unit"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "anl_data_coverage"
+                    }
+                  },
+                  "Property": "countries"
+                }
+              },
+              "queryRef": "anl_data_coverage.countries",
+              "nativeQueryRef": "Countries Covered",
+              "displayName": "Countries Covered"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "anl_data_coverage"
+                    }
+                  },
+                  "Property": "first_year"
+                }
+              },
+              "queryRef": "anl_data_coverage.first_year",
+              "nativeQueryRef": "First Available Year",
+              "displayName": "First Available Year"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "anl_data_coverage"
+                    }
+                  },
+                  "Property": "last_year"
+                }
+              },
+              "queryRef": "anl_data_coverage.last_year",
+              "nativeQueryRef": "Last Available Year",
+              "displayName": "Last Available Year"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "anl_data_coverage"
+                    }
+                  },
+                  "Property": "temporal_alignment"
+                }
+              },
+              "queryRef": "anl_data_coverage.temporal_alignment",
+              "nativeQueryRef": "Reporting Period",
+              "displayName": "Reporting Period"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "anl_data_coverage"
+                    }
+                  },
+                  "Property": "result_type"
+                }
+              },
+              "queryRef": "anl_data_coverage.result_type",
+              "nativeQueryRef": "Coverage Type",
+              "displayName": "Coverage Type"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "anl_data_coverage"
+                  }
+                },
+                "Property": "indicator_code"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "213.33333559389507D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "anl_data_coverage.indicator_code"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "131.11111111111111D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "anl_data_coverage.source_system"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "147.205284052808D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "anl_data_coverage.series_detail"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "196.50477934277905D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "anl_data_coverage.population_group_key"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "159.2684198224099D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "anl_data_coverage.unit"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "143.9028352387648D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "anl_data_coverage.temporal_alignment"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "135.600959310711D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "anl_data_coverage.result_type"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "346.26697839374435D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "anl_data_coverage.indicator_name"
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {}
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Indicator Details'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Explore indicator definitions, population groups, geographic coverage and reporting periods.'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualTooltip": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "showTooltipFieldsOnly": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "sentenceTemplate": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Each row represents an indicator or analytical series.\n\nCountries Covered shows geographic availability. First and Last Available Year indicate the reporting range, not continuous annual coverage.\n\nRepeated indicators may represent different population groups, thresholds or reporting definitions.'"
+                }
+              }
+            },
+            "showChartSpecificTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "showSentenceFormat": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "d11da657dfa0772a70d4",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "anl_data_coverage"
+              }
+            },
+            "Property": "indicator_name"
+          }
+        },
+        "type": "Advanced",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "a",
+              "Entity": "anl_data_coverage",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Not": {
+                  "Expression": {
+                    "Comparison": {
+                      "ComparisonKind": 0,
+                      "Left": {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "a"
+                            }
+                          },
+                          "Property": "indicator_name"
+                        }
+                      },
+                      "Right": {
+                        "Literal": {
+                          "Value": "null"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "7085c075e07aecc5454c",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "anl_data_coverage"
+              }
+            },
+            "Property": "indicator_code"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "e1ffaab6a67b7e9ff40c",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "anl_data_coverage"
+              }
+            },
+            "Property": "source_system"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "ae7f53ef8b1d505a0566",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "anl_data_coverage"
+              }
+            },
+            "Property": "series_detail"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "4a9fd1a122dcfa426ece",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "anl_data_coverage"
+              }
+            },
+            "Property": "population_group_key"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "b6bb2851cce33a3e5ce9",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "anl_data_coverage"
+              }
+            },
+            "Property": "unit"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "91a71f592b0528533907",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "anl_data_coverage"
+              }
+            },
+            "Property": "countries"
+          }
+        },
+        "type": "Advanced",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "a",
+              "Entity": "anl_data_coverage",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Not": {
+                  "Expression": {
+                    "Comparison": {
+                      "ComparisonKind": 0,
+                      "Left": {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "a"
+                            }
+                          },
+                          "Property": "countries"
+                        }
+                      },
+                      "Right": {
+                        "Literal": {
+                          "Value": "null"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "5a0f12f52318ab6caf46",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "anl_data_coverage"
+              }
+            },
+            "Property": "first_year"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "0b15a1cabf537514ef07",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "anl_data_coverage"
+              }
+            },
+            "Property": "last_year"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "4f8e648107343fd6de4e",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "anl_data_coverage"
+              }
+            },
+            "Property": "temporal_alignment"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "3eae1fcee5f0230efb3f",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "anl_data_coverage"
+              }
+            },
+            "Property": "result_type"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}

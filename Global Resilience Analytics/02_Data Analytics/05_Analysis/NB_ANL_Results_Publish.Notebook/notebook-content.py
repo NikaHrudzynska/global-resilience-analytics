@@ -323,10 +323,12 @@ RESEARCH_COLUMNS = [
     "source_notebook_export",
     "source_system",
     "relationship",
+    "measure",
     "indicator_code",
     "indicator_name",
     "unit",
     "population_group_key",
+    "population_group_label",
     "series_detail",
     "temporal_alignment",
     "predictor",
@@ -370,6 +372,7 @@ COVERAGE_COLUMNS = [
     "temporal_alignment",
     "first_year",
     "last_year",
+    "reference_year",
     "year",
     "years",
     "lag_years",
@@ -388,7 +391,7 @@ COVERAGE_COLUMNS = [
 INTEGER_COLUMNS = {
     "lag", "lag_years", "relative_year",
     "observations", "countries",
-    "first_year", "last_year", "year", "years",
+    "first_year", "last_year", "reference_year", "year", "years",
     "country_years", "matched_country_years",
     "population_groups",
     "female_observations", "total_observations",
@@ -460,6 +463,72 @@ research_results = standardize(
 data_coverage = standardize(
     coverage_raw, COVERAGE_COLUMNS
 )
+
+# ILOSTAT — POPULATION GROUP DISPLAY LABELS
+def population_label(row):
+
+    if (
+        row["research_domain"] != "FAMILY_SUPPORT"
+        or row["source_system"] != "ILOSTAT"
+    ):
+        return None
+
+    details = json.loads(row["metadata_json"] or "{}")
+
+    sex = details.get("sex")
+    household = details.get("household_type")
+    children = details.get("children_category")
+
+    if not all(x is not None for x in [sex, household, children]):
+        return None
+
+    household_labels = {
+        "LONE_PARENT": "Lone parent",
+        "EXTENDED_FAMILY": "Extended family",
+        "ONE_PERSON": "One-person household",
+        "COUPLE_WITH_CHILDREN": "Couple with children",
+        "COUPLE_WITHOUT_CHILDREN": "Couple without children"
+    }
+
+    child_labels = {
+        "0": "0 children",
+        "1": "1 child",
+        "2": "2 children",
+        "3": "3 children",
+        "3_": "3+ children",
+        "YES": "Children: Yes",
+        "NO": "Children: No"
+    }
+
+    return " · ".join([
+        str(sex).title(),
+        household_labels.get(household, household),
+        child_labels.get(str(children), f"Category {children}")
+    ])
+
+research_results["population_group_label"] = (
+    research_results.apply(population_label, axis=1)
+)
+
+print(
+    "ILOSTAT labels created:",
+    research_results["population_group_label"].notna().sum()
+)
+
+# WHO — COVERAGE SOURCE METADATA
+who_mask = (
+    data_coverage["research_domain"].eq("HEALTH")
+    & data_coverage["result_type"].isin([
+        "indicator_coverage",
+        "female_coverage"
+    ])
+    & data_coverage["source_system"].isna()
+)
+
+data_coverage.loc[who_mask, "source_system"] = "WHO"
+
+print(f"WHO metadata updated: {who_mask.sum()} records")
+
 
 # Reconcile standardized records with current source exports.
 assert len(research_results) + len(data_coverage) == SOURCE_RECORDS, (

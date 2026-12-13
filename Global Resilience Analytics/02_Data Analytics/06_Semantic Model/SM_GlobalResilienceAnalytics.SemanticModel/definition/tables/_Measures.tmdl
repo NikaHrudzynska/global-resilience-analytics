@@ -1,0 +1,53 @@
+table _Measures
+	lineageTag: 81d14477-b7ed-40df-918e-de79f18b222f
+
+	measure 'Research Results Count' =
+			
+			COUNTROWS('anl_research_results')
+		formatString: 0
+		lineageTag: 8e399567-47f7-4c4a-90e8-c6334ce81ff5
+
+		changedProperty = Name
+
+	measure 'Regression Models' =
+			
+			CALCULATE(
+			    COUNTROWS('anl_research_results'),
+			    'anl_research_results'[result_type] IN {
+			        "regressions",
+			        "pathways",
+			        "interactions"
+			    }
+			)
+		formatString: 0
+		lineageTag: 209b888f-b8dc-4d04-b1ba-eb6afd64ce14
+
+	measure 'Research Domains' =
+			
+			DISTINCTCOUNT(
+			    'anl_research_results'[research_domain]
+			)
+		formatString: 0
+		lineageTag: 506d9fae-69ee-4a14-96bf-802f50d1b169
+
+	measure 'Coverage Records' =
+			
+			COUNTROWS('anl_data_coverage')
+		formatString: 0
+		lineageTag: 9a535213-b758-4f6e-89d2-f091ece02868
+
+	column Value
+		formatString: 0
+		lineageTag: 85963244-e476-4032-b1c5-7b512d2b9137
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Value]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = calculated
+		mode: import
+		source = { BLANK() }
+
+	annotation PBI_Id = 5a06a13df56740b2abe715d3226dc50d
+

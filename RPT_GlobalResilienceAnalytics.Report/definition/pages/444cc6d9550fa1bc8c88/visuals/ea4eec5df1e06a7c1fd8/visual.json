@@ -1,0 +1,73 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "ea4eec5df1e06a7c1fd8",
+  "position": {
+    "x": 1713.3333333333333,
+    "y": 23.333333333333332,
+    "z": 2,
+    "height": 361.11111111111109,
+    "width": 171.11111111111111,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "anl_data_coverage"
+                    }
+                  },
+                  "Property": "source_system"
+                }
+              },
+              "queryRef": "anl_data_coverage.source_system",
+              "nativeQueryRef": "Filter by Data Source",
+              "active": true,
+              "displayName": "Filter by Data Source"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Basic'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "cb99b54a1e3ca726b620",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "anl_data_coverage"
+              }
+            },
+            "Property": "source_system"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

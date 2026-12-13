@@ -1,0 +1,25 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.2.0/schema.json",
+  "name": "1b6e660697dc86e7eaf7",
+  "displayName": "Women's Health & Fertility",
+  "displayOption": "FitToPage",
+  "height": 1080,
+  "width": 1920,
+  "visualInteractions": [
+    {
+      "source": "c74b546a3e1ce401cda0",
+      "target": "a2083211908a32d8aac0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "c74b546a3e1ce401cda0",
+      "target": "e891fb0a26b26f6dc3a2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "c74b546a3e1ce401cda0",
+      "target": "a9252d07f08a41b62ebe",
+      "type": "NoFilter"
+    }
+  ]
+}

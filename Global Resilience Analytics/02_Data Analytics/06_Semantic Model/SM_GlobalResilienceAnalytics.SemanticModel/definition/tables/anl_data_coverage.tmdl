@@ -124,90 +124,108 @@ table anl_data_coverage
 		formatString: 0
 		lineageTag: 0ef97978-c475-4373-a8cf-abc31fa4835a
 		sourceLineageTag: first_year
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: first_year
 
-		annotation SummarizationSetBy = Automatic
+		changedProperty = SummarizeBy
+
+		annotation SummarizationSetBy = User
 
 	column last_year
 		dataType: int64
 		formatString: 0
 		lineageTag: 9532d98b-5fd4-4bf2-8aa7-c0303bba96cd
 		sourceLineageTag: last_year
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: last_year
 
-		annotation SummarizationSetBy = Automatic
+		changedProperty = SummarizeBy
+
+		annotation SummarizationSetBy = User
 
 	column year
 		dataType: int64
 		formatString: 0
 		lineageTag: ca59ae65-0e7a-4b82-a024-0c90700b2b0e
 		sourceLineageTag: year
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: year
 
-		annotation SummarizationSetBy = Automatic
+		changedProperty = SummarizeBy
+
+		annotation SummarizationSetBy = User
 
 	column years
 		dataType: int64
 		formatString: 0
 		lineageTag: 6c46bcaa-dcc6-43f7-9131-a5a6ef216062
 		sourceLineageTag: years
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: years
 
-		annotation SummarizationSetBy = Automatic
+		changedProperty = SummarizeBy
+
+		annotation SummarizationSetBy = User
 
 	column lag_years
 		dataType: int64
 		formatString: 0
 		lineageTag: 0161fb74-0014-4f4a-8c59-122b34ec7977
 		sourceLineageTag: lag_years
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: lag_years
 
-		annotation SummarizationSetBy = Automatic
+		changedProperty = SummarizeBy
+
+		annotation SummarizationSetBy = User
 
 	column observations
 		dataType: int64
 		formatString: 0
 		lineageTag: 482bd3bb-5958-43b1-96eb-54b8d062c9ba
 		sourceLineageTag: observations
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: observations
 
-		annotation SummarizationSetBy = Automatic
+		changedProperty = SummarizeBy
+
+		annotation SummarizationSetBy = User
 
 	column country_years
 		dataType: int64
 		formatString: 0
 		lineageTag: c7502e3b-9f04-4181-9b60-9f7b5c266fa6
 		sourceLineageTag: country_years
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: country_years
 
-		annotation SummarizationSetBy = Automatic
+		changedProperty = SummarizeBy
+
+		annotation SummarizationSetBy = User
 
 	column matched_country_years
 		dataType: int64
 		formatString: 0
 		lineageTag: e09fb427-25a0-4b11-9f7c-419232eb430f
 		sourceLineageTag: matched_country_years
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: matched_country_years
 
-		annotation SummarizationSetBy = Automatic
+		changedProperty = SummarizeBy
+
+		annotation SummarizationSetBy = User
 
 	column countries
 		dataType: int64
 		formatString: 0
 		lineageTag: 5622a3da-00b4-4b4b-a1f8-2e770daea8ab
 		sourceLineageTag: countries
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: countries
 
-		annotation SummarizationSetBy = Automatic
+		changedProperty = SummarizeBy
+
+		annotation SummarizationSetBy = User
 
 	column population_groups
 		dataType: int64
@@ -224,40 +242,48 @@ table anl_data_coverage
 		formatString: 0
 		lineageTag: f828548e-7c0a-440b-aa7f-a5577ba89dab
 		sourceLineageTag: female_observations
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: female_observations
 
-		annotation SummarizationSetBy = Automatic
+		changedProperty = SummarizeBy
+
+		annotation SummarizationSetBy = User
 
 	column total_observations
 		dataType: int64
 		formatString: 0
 		lineageTag: 5f329941-4cfb-4f4a-9ae1-364b37aa7a19
 		sourceLineageTag: total_observations
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: total_observations
 
-		annotation SummarizationSetBy = Automatic
+		changedProperty = SummarizeBy
+
+		annotation SummarizationSetBy = User
 
 	column max_country_years
 		dataType: int64
 		formatString: 0
 		lineageTag: 0682419f-237a-405a-ab73-8cc5cb52f1ca
 		sourceLineageTag: max_country_years
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: max_country_years
 
-		annotation SummarizationSetBy = Automatic
+		changedProperty = SummarizeBy
+
+		annotation SummarizationSetBy = User
 
 	column max_countries
 		dataType: int64
 		formatString: 0
 		lineageTag: 9c8ee0a8-efc6-4b10-9ad3-9ec6099f29ad
 		sourceLineageTag: max_countries
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: max_countries
 
-		annotation SummarizationSetBy = Automatic
+		changedProperty = SummarizeBy
+
+		annotation SummarizationSetBy = User
 
 	column status
 		dataType: string
@@ -274,6 +300,16 @@ table anl_data_coverage
 		sourceLineageTag: metadata_json
 		summarizeBy: none
 		sourceColumn: metadata_json
+
+		annotation SummarizationSetBy = Automatic
+
+	column reference_year
+		dataType: int64
+		formatString: 0
+		lineageTag: d1e0a647-c320-4a52-89e0-999494e53cd8
+		sourceLineageTag: reference_year
+		summarizeBy: sum
+		sourceColumn: reference_year
 
 		annotation SummarizationSetBy = Automatic
 

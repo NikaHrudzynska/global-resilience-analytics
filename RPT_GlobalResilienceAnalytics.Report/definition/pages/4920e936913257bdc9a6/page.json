@@ -1,0 +1,20 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.2.0/schema.json",
+  "name": "4920e936913257bdc9a6",
+  "displayName": "Living Conditions & Fertility",
+  "displayOption": "FitToPage",
+  "height": 1080,
+  "width": 1920,
+  "visualInteractions": [
+    {
+      "source": "7678e84881c5fa06e601",
+      "target": "e45862e1207118072460",
+      "type": "NoFilter"
+    },
+    {
+      "source": "7678e84881c5fa06e601",
+      "target": "d1c63b126c575dab92f4",
+      "type": "NoFilter"
+    }
+  ]
+}

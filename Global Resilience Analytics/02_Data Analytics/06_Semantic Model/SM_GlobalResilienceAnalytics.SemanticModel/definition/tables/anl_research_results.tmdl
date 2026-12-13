@@ -188,91 +188,115 @@ table anl_research_results
 
 	column coefficient
 		dataType: double
+		formatString: 0.000000
 		lineageTag: 6fa4ab7d-0bec-4013-b8bc-1ad0e7551c33
 		sourceLineageTag: coefficient
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: coefficient
 
-		annotation SummarizationSetBy = Automatic
+		changedProperty = SummarizeBy
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
+		changedProperty = FormatString
+
+		annotation SummarizationSetBy = User
 
 	column coefficient_per_1000
 		dataType: double
+		formatString: 0.000000
 		lineageTag: ffc24f30-a0cf-40de-8446-6cd0bee58700
 		sourceLineageTag: coefficient_per_1000
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: coefficient_per_1000
 
-		annotation SummarizationSetBy = Automatic
+		changedProperty = SummarizeBy
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
+		changedProperty = FormatString
+
+		annotation SummarizationSetBy = User
 
 	column std_error
 		dataType: double
+		formatString: 0.000000
 		lineageTag: 18673ed6-6af6-4d8c-a7c6-7b5d0a0aae9c
 		sourceLineageTag: std_error
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: std_error
 
-		annotation SummarizationSetBy = Automatic
+		changedProperty = FormatString
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
+		changedProperty = SummarizeBy
+
+		annotation SummarizationSetBy = User
 
 	column p_value
 		dataType: double
+		formatString: 0.000000
 		lineageTag: d725daee-8404-44d2-be32-2aa37bc4bb4d
 		sourceLineageTag: p_value
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: p_value
 
-		annotation SummarizationSetBy = Automatic
+		changedProperty = SummarizeBy
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
+		changedProperty = FormatString
+
+		annotation SummarizationSetBy = User
 
 	column p_value_per_1000
 		dataType: double
+		formatString: 0.000000
 		lineageTag: 778f54e0-a945-445d-9d4d-39d88b313405
 		sourceLineageTag: p_value_per_1000
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: p_value_per_1000
 
-		annotation SummarizationSetBy = Automatic
+		changedProperty = SummarizeBy
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
+		changedProperty = FormatString
+
+		annotation SummarizationSetBy = User
 
 	column r_squared
 		dataType: double
+		formatString: 0.0000
 		lineageTag: 0f0b6dd7-8215-4f98-a86e-cbcb6b637c84
 		sourceLineageTag: r_squared
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: r_squared
 
-		annotation SummarizationSetBy = Automatic
+		changedProperty = SummarizeBy
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
+		changedProperty = FormatString
+
+		annotation SummarizationSetBy = User
 
 	column pearson_r
 		dataType: double
+		formatString: 0.0000
 		lineageTag: a2507910-5aee-4f98-bc95-ad0728a2feb8
 		sourceLineageTag: pearson_r
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: pearson_r
 
-		annotation SummarizationSetBy = Automatic
+		changedProperty = SummarizeBy
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
+		changedProperty = FormatString
+
+		annotation SummarizationSetBy = User
 
 	column spearman_r
 		dataType: double
+		formatString: 0.0000
 		lineageTag: fd451c2c-19d0-4bb5-90a6-0fa59b2423aa
 		sourceLineageTag: spearman_r
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: spearman_r
 
-		annotation SummarizationSetBy = Automatic
+		changedProperty = SummarizeBy
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
+		changedProperty = FormatString
+
+		annotation SummarizationSetBy = User
 
 	column sample
 		dataType: string
@@ -295,36 +319,47 @@ table anl_research_results
 
 	column mean_fertility
 		dataType: double
+		formatString: 0.000
 		lineageTag: 4cf4ab63-edf8-495a-bf65-7a075cbc9854
 		sourceLineageTag: mean_fertility
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: mean_fertility
 
-		annotation SummarizationSetBy = Automatic
+		changedProperty = SummarizeBy
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
+		changedProperty = FormatString
+
+		annotation SummarizationSetBy = User
 
 	column mean_change
 		dataType: double
+		formatString: 0.0000
 		lineageTag: 8ce76735-8056-4894-b11c-0b635aba3dbe
 		sourceLineageTag: mean_change
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: mean_change
 
-		annotation SummarizationSetBy = Automatic
+		changedProperty = FormatString
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
+		changedProperty = SummarizeBy
+
+		annotation SummarizationSetBy = User
 
 	column median_change
 		dataType: double
+		formatString: 0
 		lineageTag: c98b4f27-c612-4020-9b61-dbe03d9a5370
 		sourceLineageTag: median_change
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: median_change
 
-		annotation SummarizationSetBy = Automatic
+		changedProperty = SummarizeBy
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
+		changedProperty = FormatString
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isDecimal":true}
 
 	column metadata_json
 		dataType: string
@@ -332,6 +367,24 @@ table anl_research_results
 		sourceLineageTag: metadata_json
 		summarizeBy: none
 		sourceColumn: metadata_json
+
+		annotation SummarizationSetBy = Automatic
+
+	column measure
+		dataType: string
+		lineageTag: 4fada762-a1f2-4795-b962-ae06fc8ddf6f
+		sourceLineageTag: measure
+		summarizeBy: none
+		sourceColumn: measure
+
+		annotation SummarizationSetBy = Automatic
+
+	column population_group_label
+		dataType: string
+		lineageTag: efe43a89-0f1d-47bf-aad1-ca84da59c3a0
+		sourceLineageTag: population_group_label
+		summarizeBy: none
+		sourceColumn: population_group_label
 
 		annotation SummarizationSetBy = Automatic
 
