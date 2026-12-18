@@ -1,0 +1,48 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.17.0/schema.json",
+  "name": "a14e15fb6e08e03ae9eb",
+  "position": {
+    "x": 38.571428571428577,
+    "y": 150,
+    "z": 3,
+    "height": 122.85714285714286,
+    "width": 728.57142857142867,
+    "tabOrder": 3
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Fertility patterns are associated with a combination of socioeconomic conditions, population health, armed conflict, forced displacement and family-support structures. However, these relationships vary substantially across indicators, countries, demographic groups and model specifications.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "14px"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "The findings highlight the importance of examining family resilience through interconnected conditions rather than isolated indicators. The available evidence supports statistical associations but does not establish causal pathways or directly measure reproductive intentions.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "14px"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,116 @@
+table fact_internal_displacement_country_year
+	lineageTag: dc39927f-9eab-4da4-9f26-93addcb2927d
+	sourceLineageTag: [dbo].[fact_internal_displacement_country_year]
+
+	column fact_key
+		dataType: string
+		lineageTag: 928fb6a8-e962-4eb7-8f36-8ae54eea1c50
+		sourceLineageTag: fact_key
+		summarizeBy: none
+		sourceColumn: fact_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column entity_key
+		dataType: string
+		lineageTag: 15baf5e1-ba95-4a07-b4fd-02526b4aca3b
+		sourceLineageTag: entity_key
+		summarizeBy: none
+		sourceColumn: entity_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column year_key
+		dataType: int64
+		formatString: 0
+		lineageTag: f4d3a8ac-e657-40c7-ad60-c3dbe3854c68
+		sourceLineageTag: year_key
+		summarizeBy: none
+		sourceColumn: year_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column conflict_idp_stock
+		dataType: int64
+		formatString: 0
+		lineageTag: f08f6fcb-bd8c-4c69-9b35-cd080015154c
+		sourceLineageTag: conflict_idp_stock
+		summarizeBy: sum
+		sourceColumn: conflict_idp_stock
+
+		annotation SummarizationSetBy = Automatic
+
+	column conflict_new_displacements
+		dataType: int64
+		formatString: 0
+		lineageTag: a2251bef-3820-4467-855d-fe5d51d60798
+		sourceLineageTag: conflict_new_displacements
+		summarizeBy: sum
+		sourceColumn: conflict_new_displacements
+
+		annotation SummarizationSetBy = Automatic
+
+	column disaster_idp_stock
+		dataType: int64
+		formatString: 0
+		lineageTag: 96d5b3d3-40e3-42e5-b0f3-232387d8687b
+		sourceLineageTag: disaster_idp_stock
+		summarizeBy: sum
+		sourceColumn: disaster_idp_stock
+
+		annotation SummarizationSetBy = Automatic
+
+	column disaster_new_displacements
+		dataType: int64
+		formatString: 0
+		lineageTag: ecc5f096-77a0-4b22-8096-bb27acdfb376
+		sourceLineageTag: disaster_new_displacements
+		summarizeBy: sum
+		sourceColumn: disaster_new_displacements
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_system
+		dataType: string
+		lineageTag: 96a4a116-e22d-4617-9092-8b448c390d6f
+		sourceLineageTag: source_system
+		summarizeBy: none
+		sourceColumn: source_system
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_dataset
+		dataType: string
+		lineageTag: 4bcca470-eb8a-4b7f-a24c-7a0187712da2
+		sourceLineageTag: source_dataset
+		summarizeBy: none
+		sourceColumn: source_dataset
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_run_id
+		dataType: string
+		lineageTag: 28d36b4c-ea4f-4d81-abdd-3a8dcc6c4614
+		sourceLineageTag: source_run_id
+		summarizeBy: none
+		sourceColumn: source_run_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column created_at_utc
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: de777019-745e-435e-a798-d8f228e3220a
+		sourceLineageTag: created_at_utc
+		summarizeBy: none
+		sourceColumn: created_at_utc
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_internal_displacement_country_year = entity
+		mode: directLake
+		source
+			entityName: fact_internal_displacement_country_year
+			schemaName: dbo
+			expressionSource: 'DirectLake - LH_Gold'
+

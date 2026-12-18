@@ -36,6 +36,54 @@ table _Measures
 		formatString: 0
 		lineageTag: 9a535213-b758-4f6e-89d2-f091ece02868
 
+	measure 'Fertility Observations' =
+			
+			COUNTROWS('fact_fertility')
+		formatString: 0
+		lineageTag: 3ce105ba-1be1-4f0f-9ba1-df7c5c4f55f9
+
+	measure 'Regression CI Lower' =
+			
+			VAR ModelCount =
+			    COUNTROWS('anl_research_results')
+			VAR Beta =
+			    SELECTEDVALUE('anl_research_results'[coefficient])
+			VAR SE =
+			    SELECTEDVALUE('anl_research_results'[std_error])
+			RETURN
+			    IF(
+			        ModelCount = 1
+			            && NOT ISBLANK(Beta)
+			            && NOT ISBLANK(SE)
+			            && SE >= 0,
+			        Beta - 1.96 * SE,
+			        BLANK()
+			    )
+		lineageTag: 56c1f405-7eae-4634-854c-9521edb80cb8
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Regression CI Upper' =
+			
+			VAR ModelCount =
+			    COUNTROWS('anl_research_results')
+			VAR Beta =
+			    SELECTEDVALUE('anl_research_results'[coefficient])
+			VAR SE =
+			    SELECTEDVALUE('anl_research_results'[std_error])
+			RETURN
+			    IF(
+			        ModelCount = 1
+			            && NOT ISBLANK(Beta)
+			            && NOT ISBLANK(SE)
+			            && SE >= 0,
+			        Beta + 1.96 * SE,
+			        BLANK()
+			    )
+		lineageTag: e7fae890-baca-4760-8259-c54c62d44117
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
 	column Value
 		formatString: 0
 		lineageTag: 85963244-e476-4032-b1c5-7b512d2b9137

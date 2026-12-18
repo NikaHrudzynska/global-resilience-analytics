@@ -1,0 +1,105 @@
+table fact_fertility
+	lineageTag: 49896d28-edce-43ed-9af9-29f1e08c2367
+	sourceLineageTag: [dbo].[fact_fertility]
+
+	column fact_key
+		dataType: string
+		lineageTag: c9ca2d87-6b9a-49ad-accb-82e0d96677c9
+		sourceLineageTag: fact_key
+		summarizeBy: none
+		sourceColumn: fact_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column entity_key
+		dataType: string
+		lineageTag: c86b1089-8eec-449d-8b27-fe59350444c4
+		sourceLineageTag: entity_key
+		summarizeBy: none
+		sourceColumn: entity_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column year_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 6aa9fcc1-c7a1-48ee-8ce8-b97617698680
+		sourceLineageTag: year_key
+		summarizeBy: none
+		sourceColumn: year_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column indicator_key
+		dataType: string
+		lineageTag: 9eda143a-72ad-4ff6-8bf9-b7e28e2304b3
+		sourceLineageTag: indicator_key
+		summarizeBy: none
+		sourceColumn: indicator_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column value
+		dataType: double
+		lineageTag: 6ec0ef61-3620-47a6-a3bd-17fa0e6f24a0
+		sourceLineageTag: value
+		summarizeBy: sum
+		sourceColumn: value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column unit
+		dataType: string
+		lineageTag: 4907875b-f865-42f9-b9f8-a5872d6d4825
+		sourceLineageTag: unit
+		summarizeBy: none
+		sourceColumn: unit
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_system
+		dataType: string
+		lineageTag: a270b7c3-8bba-4a3b-a4f2-dec326e83658
+		sourceLineageTag: source_system
+		summarizeBy: none
+		sourceColumn: source_system
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_dataset
+		dataType: string
+		lineageTag: 0cafb287-056e-46af-94ae-836677c440f3
+		sourceLineageTag: source_dataset
+		summarizeBy: none
+		sourceColumn: source_dataset
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_run_id
+		dataType: string
+		lineageTag: 33054c35-cc5e-4137-aa27-f34a86692a56
+		sourceLineageTag: source_run_id
+		summarizeBy: none
+		sourceColumn: source_run_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column created_at_utc
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 362c5053-4a6c-43d3-bbe7-e3713a24e543
+		sourceLineageTag: created_at_utc
+		summarizeBy: none
+		sourceColumn: created_at_utc
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_fertility = entity
+		mode: directLake
+		source
+			entityName: fact_fertility
+			schemaName: dbo
+			expressionSource: 'DirectLake - LH_Gold'
+

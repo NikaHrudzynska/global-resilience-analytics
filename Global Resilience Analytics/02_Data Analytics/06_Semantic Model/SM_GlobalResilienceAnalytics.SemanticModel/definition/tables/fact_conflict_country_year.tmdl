@@ -1,0 +1,199 @@
+table fact_conflict_country_year
+	lineageTag: 5b3cc00a-faab-4d7b-b0cb-3d75e566d697
+	sourceLineageTag: [dbo].[fact_conflict_country_year]
+
+	column entity_key
+		dataType: string
+		lineageTag: ed641816-1308-4150-9d07-a664defa3349
+		sourceLineageTag: entity_key
+		summarizeBy: none
+		sourceColumn: entity_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column year_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 7d085b5d-18af-41f9-88e4-ac466d70b17a
+		sourceLineageTag: year_key
+		summarizeBy: none
+		sourceColumn: year_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column conflict_event_count
+		dataType: int64
+		formatString: 0
+		lineageTag: 62f87a61-8470-4b7e-abe4-3912f89f6567
+		sourceLineageTag: conflict_event_count
+		summarizeBy: sum
+		sourceColumn: conflict_event_count
+
+		annotation SummarizationSetBy = Automatic
+
+	column active_conflict_count
+		dataType: int64
+		formatString: 0
+		lineageTag: be4edd9b-627a-420f-98d6-41f5d610dad2
+		sourceLineageTag: active_conflict_count
+		summarizeBy: sum
+		sourceColumn: active_conflict_count
+
+		annotation SummarizationSetBy = Automatic
+
+	column active_dyad_count
+		dataType: int64
+		formatString: 0
+		lineageTag: 8d7215f0-a584-4e94-b9c0-ff0e2ded1707
+		sourceLineageTag: active_dyad_count
+		summarizeBy: sum
+		sourceColumn: active_dyad_count
+
+		annotation SummarizationSetBy = Automatic
+
+	column state_based_event_count
+		dataType: int64
+		formatString: 0
+		lineageTag: 407745ae-fa60-4c24-aa21-14bfb2cb9aac
+		sourceLineageTag: state_based_event_count
+		summarizeBy: sum
+		sourceColumn: state_based_event_count
+
+		annotation SummarizationSetBy = Automatic
+
+	column non_state_event_count
+		dataType: int64
+		formatString: 0
+		lineageTag: f9ba22d6-266f-4b56-93a8-c864448d3cd7
+		sourceLineageTag: non_state_event_count
+		summarizeBy: sum
+		sourceColumn: non_state_event_count
+
+		annotation SummarizationSetBy = Automatic
+
+	column one_sided_event_count
+		dataType: int64
+		formatString: 0
+		lineageTag: 432b7830-6968-4996-afac-aea409439b0b
+		sourceLineageTag: one_sided_event_count
+		summarizeBy: sum
+		sourceColumn: one_sided_event_count
+
+		annotation SummarizationSetBy = Automatic
+
+	column deaths_best
+		dataType: int64
+		formatString: 0
+		lineageTag: d7c534dd-ab24-4b2b-849d-9971d0f44626
+		sourceLineageTag: deaths_best
+		summarizeBy: sum
+		sourceColumn: deaths_best
+
+		annotation SummarizationSetBy = Automatic
+
+	column deaths_low
+		dataType: int64
+		formatString: 0
+		lineageTag: 611842a2-c3f1-47bc-a81d-a553bece7127
+		sourceLineageTag: deaths_low
+		summarizeBy: sum
+		sourceColumn: deaths_low
+
+		annotation SummarizationSetBy = Automatic
+
+	column deaths_high
+		dataType: int64
+		formatString: 0
+		lineageTag: 5cfae7cf-7a31-4dec-a77f-77d9e3a05b04
+		sourceLineageTag: deaths_high
+		summarizeBy: sum
+		sourceColumn: deaths_high
+
+		annotation SummarizationSetBy = Automatic
+
+	column actor_a_deaths
+		dataType: int64
+		formatString: 0
+		lineageTag: 731a1063-933e-4369-937e-567ce0de4f41
+		sourceLineageTag: actor_a_deaths
+		summarizeBy: sum
+		sourceColumn: actor_a_deaths
+
+		annotation SummarizationSetBy = Automatic
+
+	column actor_b_deaths
+		dataType: int64
+		formatString: 0
+		lineageTag: 3b9d8fe4-1b53-495a-a83b-89da8e08dcd2
+		sourceLineageTag: actor_b_deaths
+		summarizeBy: sum
+		sourceColumn: actor_b_deaths
+
+		annotation SummarizationSetBy = Automatic
+
+	column civilian_deaths
+		dataType: int64
+		formatString: 0
+		lineageTag: f8fc7a3d-4f78-45d3-808e-965bd87c475b
+		sourceLineageTag: civilian_deaths
+		summarizeBy: sum
+		sourceColumn: civilian_deaths
+
+		annotation SummarizationSetBy = Automatic
+
+	column unknown_deaths
+		dataType: int64
+		formatString: 0
+		lineageTag: 929b2852-69cc-4fbe-9794-365983944f4f
+		sourceLineageTag: unknown_deaths
+		summarizeBy: sum
+		sourceColumn: unknown_deaths
+
+		annotation SummarizationSetBy = Automatic
+
+	column events_with_non_ordered_bounds
+		dataType: int64
+		formatString: 0
+		lineageTag: 9eb1308d-6ed5-43f1-858f-a57298937e9e
+		sourceLineageTag: events_with_non_ordered_bounds
+		summarizeBy: sum
+		sourceColumn: events_with_non_ordered_bounds
+
+		annotation SummarizationSetBy = Automatic
+
+	column conflict_active_flag
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 2952df52-268e-4d00-8c11-b2a538285a39
+		sourceLineageTag: conflict_active_flag
+		summarizeBy: none
+		sourceColumn: conflict_active_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column fact_key
+		dataType: string
+		lineageTag: 2f88a2d9-cfbc-49ae-98ad-c4c455d6d8a1
+		sourceLineageTag: fact_key
+		summarizeBy: none
+		sourceColumn: fact_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column created_at_utc
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 221e59de-cbfc-4b5e-97af-90bdb2508d58
+		sourceLineageTag: created_at_utc
+		summarizeBy: none
+		sourceColumn: created_at_utc
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_conflict_country_year = entity
+		mode: directLake
+		source
+			entityName: fact_conflict_country_year
+			schemaName: dbo
+			expressionSource: 'DirectLake - LH_Gold'
+

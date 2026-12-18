@@ -15,4 +15,9 @@ annotation PBI_ProTooling = ["DirectLakeOnOneLakeInWeb","WebModelingEdit","DaxQu
 ref table anl_data_coverage
 ref table anl_research_results
 ref table _Measures
+ref table dim_entity
+ref table fact_conflict_country_year
+ref table fact_fertility
+ref table fact_internal_displacement_country_year
+ref table dim_date
 

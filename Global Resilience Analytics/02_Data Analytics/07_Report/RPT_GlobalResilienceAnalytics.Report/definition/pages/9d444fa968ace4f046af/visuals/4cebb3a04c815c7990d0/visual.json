@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.17.0/schema.json",
+  "name": "4cebb3a04c815c7990d0",
+  "position": {
+    "x": 798.57142857142867,
+    "y": 150,
+    "z": 21,
+    "height": 64.285714285714292,
+    "width": 728.57142857142867,
+    "tabOrder": 21
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Statistical significance does not establish causality or practical importance. Model results depend on sample coverage, indicator definitions, controls and temporal alignment. Multiple comparisons increase the possibility of chance findings.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "14px"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

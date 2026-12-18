@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.17.0/schema.json",
+  "name": "7cb40e228ed19970e9e6",
+  "position": {
+    "x": 817.14285714285722,
+    "y": 624.28571428571433,
+    "z": 19,
+    "height": 38.571428571428577,
+    "width": 728.57142857142867,
+    "tabOrder": 19
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "The displacement-to-housing pathway could not be estimated reliably because overlapping observations were available for only one country. This represents a data limitation, not evidence that the relationship does not exist.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "14px"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

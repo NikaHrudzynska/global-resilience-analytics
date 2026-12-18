@@ -1,0 +1,48 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.17.0/schema.json",
+  "name": "3c90546307600a0160de",
+  "position": {
+    "x": 817.14285714285722,
+    "y": 500.00000000000006,
+    "z": 17,
+    "height": 104.28571428571429,
+    "width": 728.57142857142867,
+    "tabOrder": 17
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Integrated models indicate that destabilization, economic conditions and fertility are statistically interconnected. Conflict intensity is negatively associated with GDP per capita in the tested models, while housing affordability shows a negative same-year association with fertility.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "14px"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Interaction estimates suggest that economic context may modify some destabilization-fertility associations. However, the available models do not establish causal mediation or moderation.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "14px"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

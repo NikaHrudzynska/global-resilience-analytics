@@ -1,0 +1,16 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmarksMetadata/1.0.0/schema.json",
+  "items": [
+    {
+      "name": "d5cbf77675ec5a6e1433"
+    },
+    {
+      "name": "d72665cf2e300a178984",
+      "displayName": "Country Explorer Modes",
+      "children": [
+        "112a27105e2b637bc3bb",
+        "1a379f977beba7bd842a"
+      ]
+    }
+  ]
+}

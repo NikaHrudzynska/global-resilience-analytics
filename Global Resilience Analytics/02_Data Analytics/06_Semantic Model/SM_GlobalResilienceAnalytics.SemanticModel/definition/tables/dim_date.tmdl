@@ -1,0 +1,60 @@
+table dim_date
+	lineageTag: 03ef9179-72c8-4c03-b68f-82bada99d92c
+	sourceLineageTag: [dbo].[dim_date]
+
+	column year_key
+		dataType: int64
+		formatString: 0
+		lineageTag: bc295c35-4133-429a-9c10-dc62618bc420
+		sourceLineageTag: year_key
+		summarizeBy: none
+		sourceColumn: year_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column year
+		dataType: int64
+		formatString: 0
+		lineageTag: 900b74a8-6719-4da0-805d-782909594303
+		sourceLineageTag: year
+		summarizeBy: sum
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+	column decade
+		dataType: int64
+		formatString: 0
+		lineageTag: df46363e-25db-466d-8c1a-3a5c0ab24314
+		sourceLineageTag: decade
+		summarizeBy: sum
+		sourceColumn: decade
+
+		annotation SummarizationSetBy = Automatic
+
+	column half_century
+		dataType: string
+		lineageTag: 144f2095-5c8b-4fa9-b3ef-6bd38a546c08
+		sourceLineageTag: half_century
+		summarizeBy: none
+		sourceColumn: half_century
+
+		annotation SummarizationSetBy = Automatic
+
+	column created_at_utc
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 9db5e547-485a-4311-8719-c5c608c7015d
+		sourceLineageTag: created_at_utc
+		summarizeBy: none
+		sourceColumn: created_at_utc
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_date = entity
+		mode: directLake
+		source
+			entityName: dim_date
+			schemaName: dbo
+			expressionSource: 'DirectLake - LH_Gold'
+

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.17.0/schema.json",
+  "name": "7479402b10e72e2790a2",
+  "position": {
+    "x": 1505.7142857142858,
+    "y": 494.28571428571433,
+    "z": 39,
+    "height": 41.428571428571431,
+    "width": 414.28571428571433,
+    "tabOrder": 39
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Total fertility rates measure observed fertility patterns, not desired family size or intentions to have children.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "14px"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

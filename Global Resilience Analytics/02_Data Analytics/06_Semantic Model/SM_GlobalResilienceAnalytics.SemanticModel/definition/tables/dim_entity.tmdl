@@ -1,0 +1,208 @@
+table dim_entity
+	lineageTag: 5a36c110-2e0b-458d-aca9-e8728deb9829
+	sourceLineageTag: [dbo].[dim_entity]
+
+	column entity_key
+		dataType: string
+		lineageTag: 20bb0eb0-33c5-4393-b4e1-03532bc7fa2d
+		sourceLineageTag: entity_key
+		summarizeBy: none
+		sourceColumn: entity_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column entity_code
+		dataType: string
+		lineageTag: 25c1d568-5054-4cc9-af2e-7ba5746379d8
+		sourceLineageTag: entity_code
+		summarizeBy: none
+		sourceColumn: entity_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column entity_name
+		dataType: string
+		lineageTag: cfbc6c73-6442-4ba0-b868-15030d39760f
+		sourceLineageTag: entity_name
+		summarizeBy: none
+		sourceColumn: entity_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column entity_type_raw
+		dataType: string
+		lineageTag: feb67f49-6573-496c-808c-86885fa4c317
+		sourceLineageTag: entity_type_raw
+		summarizeBy: none
+		sourceColumn: entity_type_raw
+
+		annotation SummarizationSetBy = Automatic
+
+	column entity_class
+		dataType: string
+		lineageTag: 9aeff1b8-a9f7-4991-b26c-6e996d8f1403
+		sourceLineageTag: entity_class
+		summarizeBy: none
+		sourceColumn: entity_class
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_country_level
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: eb583266-bfe1-43e2-be3b-83d886ca486b
+		sourceLineageTag: is_country_level
+		summarizeBy: none
+		sourceColumn: is_country_level
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_aggregate
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 33f25bf8-2b30-4c8a-8309-a301efbe9ec4
+		sourceLineageTag: is_aggregate
+		summarizeBy: none
+		sourceColumn: is_aggregate
+
+		annotation SummarizationSetBy = Automatic
+
+	column aggregate_type
+		dataType: string
+		lineageTag: 3566ab1d-a6ff-430d-a00f-6b4e2eb37439
+		sourceLineageTag: aggregate_type
+		summarizeBy: none
+		sourceColumn: aggregate_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column canonical_country_iso3
+		dataType: string
+		lineageTag: 110948e6-653a-4540-b407-8abaf08ad6cd
+		sourceLineageTag: canonical_country_iso3
+		summarizeBy: none
+		sourceColumn: canonical_country_iso3
+
+		annotation SummarizationSetBy = Automatic
+
+	column country_dimension_match
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 190e7f5b-93ca-4345-a2b4-2562f86b1cbb
+		sourceLineageTag: country_dimension_match
+		summarizeBy: none
+		sourceColumn: country_dimension_match
+
+		annotation SummarizationSetBy = Automatic
+
+	column iso2
+		dataType: string
+		lineageTag: c574d207-3de1-4f7d-8c8f-993473a11ee6
+		sourceLineageTag: iso2
+		summarizeBy: none
+		sourceColumn: iso2
+
+		annotation SummarizationSetBy = Automatic
+
+	column region_code
+		dataType: string
+		lineageTag: acabbb2c-3156-4963-9041-97b40be058cc
+		sourceLineageTag: region_code
+		summarizeBy: none
+		sourceColumn: region_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column region
+		dataType: string
+		lineageTag: 7286f7af-6ffc-4feb-8a7d-fe27170ff888
+		sourceLineageTag: region
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	column income_level_code
+		dataType: string
+		lineageTag: 4c3e3ec1-2c7e-48f0-94f5-775bd758f20c
+		sourceLineageTag: income_level_code
+		summarizeBy: none
+		sourceColumn: income_level_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column income_level
+		dataType: string
+		lineageTag: 7b826769-c8db-4a89-885b-3e4647fe78db
+		sourceLineageTag: income_level
+		summarizeBy: none
+		sourceColumn: income_level
+
+		annotation SummarizationSetBy = Automatic
+
+	column lending_type_code
+		dataType: string
+		lineageTag: 3c843616-fda3-4e6b-b48c-d330b31d376e
+		sourceLineageTag: lending_type_code
+		summarizeBy: none
+		sourceColumn: lending_type_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column lending_type
+		dataType: string
+		lineageTag: 9f7772d3-d81e-48c2-a221-5d7b440dda93
+		sourceLineageTag: lending_type
+		summarizeBy: none
+		sourceColumn: lending_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column capital_city
+		dataType: string
+		lineageTag: b29b8115-10d4-481d-a3b9-f21f24385845
+		sourceLineageTag: capital_city
+		summarizeBy: none
+		sourceColumn: capital_city
+
+		annotation SummarizationSetBy = Automatic
+
+	column longitude
+		dataType: double
+		lineageTag: f74c4eeb-5c3c-4f0c-89d1-09dcd7a88785
+		sourceLineageTag: longitude
+		summarizeBy: sum
+		sourceColumn: longitude
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column latitude
+		dataType: double
+		lineageTag: ab0e8c78-fd36-47ee-b946-6e50d5a463d3
+		sourceLineageTag: latitude
+		summarizeBy: sum
+		sourceColumn: latitude
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column created_at_utc
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: dcb14f50-de09-4a4c-b64c-fe364bd318a0
+		sourceLineageTag: created_at_utc
+		summarizeBy: none
+		sourceColumn: created_at_utc
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_entity = entity
+		mode: directLake
+		source
+			entityName: dim_entity
+			schemaName: dbo
+			expressionSource: 'DirectLake - LH_Gold'
+

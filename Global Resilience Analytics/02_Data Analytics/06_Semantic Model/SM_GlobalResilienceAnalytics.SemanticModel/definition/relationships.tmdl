@@ -1,0 +1,24 @@
+relationship 18657074-3f13-f8e0-03e9-8e08fcd60173
+	fromColumn: fact_fertility.entity_key
+	toColumn: dim_entity.entity_key
+
+relationship 328b03f6-8138-3ce1-93b3-47d02ee0d182
+	fromColumn: fact_conflict_country_year.entity_key
+	toColumn: dim_entity.entity_key
+
+relationship 2d1e79dd-65a3-b494-39c2-15dbca0848e4
+	fromColumn: fact_internal_displacement_country_year.entity_key
+	toColumn: dim_entity.entity_key
+
+relationship d5946c31-c9da-4857-5812-ff1b5f1817ff
+	fromColumn: fact_fertility.year_key
+	toColumn: dim_date.year_key
+
+relationship ad3b0688-ebc0-975f-0211-3e335e54d599
+	fromColumn: fact_conflict_country_year.year_key
+	toColumn: dim_date.year_key
+
+relationship 2df30dbc-8a99-2415-d721-99cbdf106f1e
+	fromColumn: fact_internal_displacement_country_year.year_key
+	toColumn: dim_date.year_key
+

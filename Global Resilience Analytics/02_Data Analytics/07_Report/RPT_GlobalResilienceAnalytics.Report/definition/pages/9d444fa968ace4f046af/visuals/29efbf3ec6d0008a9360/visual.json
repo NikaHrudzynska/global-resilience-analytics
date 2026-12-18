@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.17.0/schema.json",
+  "name": "29efbf3ec6d0008a9360",
+  "position": {
+    "x": 60.000000000000007,
+    "y": 457.14285714285717,
+    "z": 9,
+    "height": 64.285714285714292,
+    "width": 728.57142857142867,
+    "tabOrder": 9
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Displacement-fertility associations differ by displacement type and geographic perspective. Asylum-seeker measures show contrasting associations in countries of origin and asylum, while some internal displacement findings are sensitive to population normalization.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "14px"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
