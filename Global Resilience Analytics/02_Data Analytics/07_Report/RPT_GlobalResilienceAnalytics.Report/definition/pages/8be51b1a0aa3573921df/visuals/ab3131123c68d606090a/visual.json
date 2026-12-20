@@ -1,0 +1,116 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.17.0/schema.json",
+  "name": "ab3131123c68d606090a",
+  "position": {
+    "x": 17.40736219618055,
+    "y": 213.70368109809004,
+    "z": 2,
+    "height": 230,
+    "width": 82.222222222222214,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Source",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "14px"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "center"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "World Bank"
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "UCDP"
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "IDMC"
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "UNHCR"
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "WHO"
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "FAOSTAT"
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "UN-Habitat"
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "ILOSTAT"
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "ILO Care"
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "UNICEF"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

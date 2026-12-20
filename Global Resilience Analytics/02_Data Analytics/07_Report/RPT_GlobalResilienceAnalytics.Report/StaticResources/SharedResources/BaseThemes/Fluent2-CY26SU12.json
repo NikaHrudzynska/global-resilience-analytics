@@ -811,14 +811,12 @@
         "rowHeaders": [
           {
             "showExpandCollapseButtons": true,
-            "legacyStyleDisabled": true,
-            "expandCollapseButtonsAlignWithText": true
+            "legacyStyleDisabled": true
           }
         ],
         "columnHeaders": [
           {
-            "showExpandCollapseButtons": true,
-            "expandCollapseButtonsAlignWithText": true
+            "showExpandCollapseButtons": true
           }
         ]
       },

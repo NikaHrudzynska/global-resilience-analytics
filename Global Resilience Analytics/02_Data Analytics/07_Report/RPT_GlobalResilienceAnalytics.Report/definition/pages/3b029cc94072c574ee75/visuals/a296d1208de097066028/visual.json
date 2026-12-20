@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
-  "name": "594f9297d7fbfb6e3d44",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.17.0/schema.json",
+  "name": "a296d1208de097066028",
   "position": {
-    "x": 182.06896551724139,
-    "y": 870.14778325123154,
-    "z": 10,
-    "height": 42.5615763546798,
-    "width": 799.21182266009851,
-    "tabOrder": 10
+    "x": 6.6666666666666661,
+    "y": 50,
+    "z": 1,
+    "height": 38.888888888888886,
+    "width": 1001.1111111111111,
+    "tabOrder": 1
   },
   "visual": {
     "visualType": "textbox",
@@ -19,11 +19,12 @@
               {
                 "textRuns": [
                   {
-                    "value": "Research objective :",
+                    "value": "Key concepts, statistical methods and data definitions used throughout Global Resilience Analytics.",
                     "textStyle": {
                       "fontWeight": "bold",
+                      "fontFamily": "Segoe UI",
                       "fontSize": "16pt",
-                      "color": "#242424"
+                      "color": "#000000"
                     }
                   }
                 ]

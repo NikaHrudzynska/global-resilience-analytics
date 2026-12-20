@@ -1,0 +1,48 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.17.0/schema.json",
+  "name": "4157508340a86c0cd69a",
+  "position": {
+    "x": 677.77777777777771,
+    "y": 721.11111111111109,
+    "z": 33,
+    "height": 94.444444444444443,
+    "width": 760,
+    "tabOrder": 33
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "The project uses structured Microsoft Fabric notebooks, Delta Lake tables and reusable analytical workflows to support repeatable processing.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "14px"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Research outputs retain source and model metadata, allowing results to be traced back to their analytical context. Version control and documented processing logic support future maintenance and reproducibility.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "14px"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
