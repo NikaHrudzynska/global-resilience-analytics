@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "RPT_GlobalResilienceAnalytics"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e058bc49-e928-aea6-4628-ef819a9e0437"
+  }
+}

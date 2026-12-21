@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "3bcb18c04c05c460c867",
+  "position": {
+    "x": 24,
+    "y": 54,
+    "z": 1,
+    "height": 34,
+    "width": 1242,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Examining interconnected relationships between destabilization, living conditions and fertility.",
+                    "textStyle": {
+                      "fontSize": "16pt",
+                      "color": "#4B5B6B",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

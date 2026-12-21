@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.17.0/schema.json",
+  "name": "0f0794d79436f71a4bb1",
+  "position": {
+    "x": 985,
+    "y": 275,
+    "z": 3,
+    "height": 64,
+    "width": 895,
+    "tabOrder": 7
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Fertility outcomes should be interpreted within the broader conditions that shape families' capacity to have and raise children. Economic security, housing, health, employment and social protection may interact with destabilization, but the present analysis cannot determine individual reproductive intentions or establish which conditions directly change fertility decisions.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "14px",
+                      "color": "#1F2A37"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
