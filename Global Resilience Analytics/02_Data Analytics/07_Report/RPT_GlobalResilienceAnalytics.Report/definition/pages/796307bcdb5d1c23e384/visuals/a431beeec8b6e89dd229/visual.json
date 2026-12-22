@@ -1,0 +1,57 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "a431beeec8b6e89dd229",
+  "position": {
+    "x": 654,
+    "y": 132,
+    "z": 2,
+    "height": 72,
+    "width": 297,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Research Domains"
+                }
+              },
+              "queryRef": "_Measures.Research Domains",
+              "nativeQueryRef": "Research Areas",
+              "displayName": "Research Areas"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "feb1acb2f12a0bcf5851",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Research Domains"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

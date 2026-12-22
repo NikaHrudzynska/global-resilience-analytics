@@ -1,0 +1,57 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "611260886d3171736ba7",
+  "position": {
+    "x": 339,
+    "y": 132,
+    "z": 1,
+    "height": 72,
+    "width": 297,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Regression Models"
+                }
+              },
+              "queryRef": "_Measures.Regression Models",
+              "nativeQueryRef": "Regression Estimates",
+              "displayName": "Regression Estimates"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "52d23861ea58c0f81fa7",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Regression Models"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}
